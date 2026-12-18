@@ -51,6 +51,7 @@ My engineering projects are designed to be **run, inspected and challenged**. I 
 
 ## Engineering evidence
 
+- **FleetOps:** [stable v1.0.0](https://github.com/Mishkaaass/fleet-management-platform/releases/tag/v1.0.0) and [five passing CI gates](https://github.com/Mishkaaass/fleet-management-platform/actions/runs/50334864940); four-agent PostgreSQL acceptance and scoped security exercises. Local lab, not production certification.
 Evidence is revision-specific. The links below are actual historical runs or documented acceptance records; they are not claims that every subsequent revision has passed.
 
 > **FleetOps release-candidate evidence:** four real Linux containers backed by PostgreSQL, 15 guided operations and verified rollback in the owner-run lab. See [acceptance records](https://github.com/Mishkaaass/fleet-management-platform/blob/main/docs/ACCEPTANCE.md) and [current CI](https://github.com/Mishkaaass/fleet-management-platform/actions). Stable publication is gated by exact-source review and image vulnerability scans.
