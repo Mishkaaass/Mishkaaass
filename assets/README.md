@@ -11,3 +11,7 @@ All GIFs use original repository screenshots, resized and color-quantized to 768
 - [Event-Driven source captures](https://github.com/Mishkaaass/event-driven-platform/tree/a37af0b827a4cf8bc47f118aafe5e9994f2fcf6a/docs/assets): engineering studio and event explorer.
 
 The other project previews link to immutable original screenshots. Native animation playback may vary by browser or GitHub's motion preferences.
+
+## Control-plane visual identity
+
+The `control-*.svg` files are original self-contained SVG illustrations. The header contains counter-rotating orbital paths; each of the seven module graphics has its own labeled conceptual system flow and animated signal trace. The failure diagram, circuit divider and footer are illustrative, not live system status or new test evidence. The CSS animations have static fallbacks and honor `prefers-reduced-motion` in browsers that expose that setting. No script, third-party image widget, network request or workflow is required by these assets. Original screenshot/GIF provenance remains unchanged.
