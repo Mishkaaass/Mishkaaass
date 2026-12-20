@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="220" viewBox="0 0 1200 220" role="img" aria-labelledby="title desc">
+<title id="title">Moshe Bogo — Operations Engineer</title>
+<desc id="desc">A minimal identity graphic with an animated signal traveling along four connected engineering stages.</desc>
+<rect x="1" y="1" width="1198" height="218" rx="16" fill="#10161e" stroke="#34414e" stroke-width="2"/>
+<path d="M37 38H1163" stroke="#34414e" stroke-width="1"/>
+<path d="M37 38H145" stroke="#73d7ca" stroke-width="3" stroke-linecap="round"/>
+<g font-family="Arial,Helvetica,sans-serif">
+<text x="38" y="111" font-size="57" font-weight="700" letter-spacing="-2.5" fill="#f0f4f8">Moshe Bogo</text>
+<text x="41" y="151" font-size="24" font-weight="400" fill="#a1b1bf">Operations Engineer</text>
+<text x="42" y="183" font-size="15" fill="#a1b1bf" letter-spacing="0.5">Linux systems / backend software / automation</text>
+</g>
+<g transform="translate(782 64)">
+<rect x="0" y="0" width="360" height="114" rx="11" fill="#263440" stroke="#34414e"/>
+<g font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#a1b1bf" font-weight="600">
+<text x="19" y="24" letter-spacing="1.8">SYSTEM LIFECYCLE</text>
+<text x="29" y="92">Build</text><text x="109" y="92">Deploy</text><text x="191" y="92">Observe</text><text x="277" y="92">Recover</text>
+</g>
+<path d="M40 56H310" stroke="#34414e" stroke-width="2.5"/>
+<path d="M40 56H310" stroke="#73d7ca" stroke-width="2.5" stroke-dasharray="270" stroke-dashoffset="0"><animate attributeName="stroke-dashoffset" values="270;0" dur="3.6s" repeatCount="1" fill="freeze"/></path>
+<circle cx="40" cy="56" r="5" fill="#10161e" stroke="#73d7ca" stroke-width="2"/><circle cx="130" cy="56" r="5" fill="#10161e" stroke="#73d7ca" stroke-width="2"/><circle cx="220" cy="56" r="5" fill="#10161e" stroke="#73d7ca" stroke-width="2"/><circle cx="310" cy="56" r="5" fill="#10161e" stroke="#73d7ca" stroke-width="2"/>
+<circle cx="310" cy="56" r="3.2" fill="#73d7ca"><animate attributeName="cx" values="40;130;220;310" keyTimes="0;0.333;0.667;1" dur="3.6s" repeatCount="1" fill="freeze"/></circle>
+</g>
+</svg>

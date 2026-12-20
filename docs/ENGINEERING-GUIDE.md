@@ -1,6 +1,6 @@
 # Engineering guide — Moshe Bogo
 
-A practical walkthrough of the seven independent portfolio projects. Use this to prepare for technical interviews or to reproduce the engineering exercises. Each linked repository is authoritative for its actual startup commands, constraints and verification.
+A practical walkthrough of the seven independent engineering projects. Use this to prepare for technical interviews or to reproduce the engineering exercises. Each linked repository is authoritative for its actual startup commands, constraints and verification.
 
 ## Read this first
 
