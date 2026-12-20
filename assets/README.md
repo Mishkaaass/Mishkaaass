@@ -35,3 +35,7 @@ The new hero, seven compact project motion graphics and signature strip are orig
 ## Motion polish
 
 `showcase/terminal.svg` animates three example read-only inspection commands. It does not depict command execution or actual output. `showcase/signal-loop.gif` is original decorative artwork (960 × 28, 48 frames, 4.32-second loop), not telemetry. `showcase/recovery.svg` illustrates rejecting an unhealthy release candidate and keeping the working version; it is conceptual artwork, not new CI evidence. The SVG animations honor reduced-motion preferences in compatible browsers. The GIF loops in browsers that permit animated images. No project previews or verification links were removed.
+
+## Orbital identity
+
+`showcase/orbital-hero.svg` uses an original mathematical torus knot projected into 3D, with a full 18-second rotation, traveling particles and static reduced-motion fallback. It contains only local SVG artwork, no script or external resources. The main README returns to the compact showcase layout from commit `9d6a628dff0b5b98ce75ceacb03af53f879bb1d0`; the earlier terminal, divider and recovery assets are retained for history but not displayed. The project table, screenshot provenance and verification links are unchanged.

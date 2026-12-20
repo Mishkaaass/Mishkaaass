@@ -1,10 +1,8 @@
-<img src="assets/showcase/hero.svg" width="100%" alt="Moshe Bogo — Operations Engineer. Software, systems and automation.">
+<img src="assets/showcase/orbital-hero.svg" width="100%" alt="Moshe Bogo — Operations Engineer. Software, systems and automation.">
 
 I build software and automation for real operational problems — from Linux system integration and provisioning to backend services, deployment and recovery.
 
 [Projects](#projects) · [Tech stack](#tech-stack) · [Full gallery](docs/PROJECT-GALLERY.md) · [Engineering guide](docs/ENGINEERING-GUIDE.md)
-
-<img src="assets/showcase/terminal.svg" width="100%" alt="Animated engineering terminal with example Git, Docker and Linux inspection commands.">
 
 ## Projects
 
@@ -83,8 +81,6 @@ Reusable backend service with testing, image scanning and release automation.<br
 
 <sub>Original application captures and screenshot-based GIFs · conceptual motion illustrations · recorded CI evidence for the starter template.</sub>
 
-<img src="assets/showcase/signal-loop.gif" width="100%" alt="">
-
 ## Tech stack
 
 <img src="assets/studio-stack.svg" width="100%" alt="Linux, Python, Go, TypeScript, Docker, Kubernetes, Terraform, GitHub Actions, PostgreSQL, Kafka, Prometheus and Grafana">
@@ -96,8 +92,6 @@ Reusable backend service with testing, image scanning and release automation.<br
 <img src="assets/showcase/signature.svg" width="100%" alt="Build, ship, observe, recover — engineering workflow illustration">
 
 I focus on reliable delivery, reproducible environments and systems that can be tested under failure.
-
-<a href="https://github.com/Mishkaaass/ci-cd-lab"><img src="assets/showcase/recovery.svg" width="100%" alt="Illustrative safe release scenario: reject an unhealthy candidate, preserve the working version, then verify service behavior."></a>
 
 [Architecture &amp; failure scenarios](docs/ENGINEERING-GUIDE.md) · [Application previews](docs/PROJECT-GALLERY.md) · [All repositories](https://github.com/Mishkaaass?tab=repositories)
 
