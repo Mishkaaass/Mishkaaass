@@ -15,3 +15,7 @@ The other project previews link to immutable original screenshots. Native animat
 ## Control-plane visual identity
 
 The `control-*.svg` files are original self-contained SVG illustrations. The header contains counter-rotating orbital paths; each of the seven module graphics has its own labeled conceptual system flow and animated signal trace. The failure diagram, circuit divider and footer are illustrative, not live system status or new test evidence. The CSS animations have static fallbacks and honor `prefers-reduced-motion` in browsers that expose that setting. No script, third-party image widget, network request or workflow is required by these assets. Original screenshot/GIF provenance remains unchanged.
+
+## Studio visual identity
+
+The ten `studio-*.svg` illustrations are self-contained, locally stored SVGs. The seven module previews use distinct conceptual animations: fleet signal routing, provider navigation, CI/CD gates, network layers, telemetry signals, event transport and code scanning. The hero uses flowing lines; the technology strip reuses the previously attributed Simple Icons marks; the engineering workflow illustrates a conceptual sequence. Motion is decorative, with static fallbacks and reduced-motion support in compatible browsers. The original application captures are linked from `docs/PROJECT-GALLERY.md`. No new metrics or live status are depicted.
