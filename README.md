@@ -1,156 +1,110 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/identity-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/identity-light.svg">
-  <img src="assets/identity-light.svg" alt="Moshe Bogo — Operations Engineer" width="100%">
-</picture>
+<img src="assets/profile-hero.svg" alt="Moshe Bogo — Operations Engineer | Software, Linux systems and automation" width="100%">
 
-I work on Linux-based embedded systems, integration and automation. A lot of my work starts where a manual process stops scaling: provisioning machines, diagnosing failures, rolling out software and making the next run repeatable.
+I work on Linux-based systems, integration and automation. I build software that makes provisioning, diagnostics and deployment repeatable, and I enjoy working through what happens when things fail.
 
-Outside work, I build backend services and operational systems to explore the same problems in environments anyone can run locally.
+[**Projects**](#projects) &nbsp; · &nbsp; [**Tech stack**](#tech-stack) &nbsp; · &nbsp; [**Engineering notes**](docs/ENGINEERING-GUIDE.md) &nbsp; · &nbsp; [**All repositories**](https://github.com/Mishkaaass?tab=repositories)
 
-[**Systems**](#systems-i-build) &nbsp; / &nbsp; [**Engineering notes**](docs/ENGINEERING-GUIDE.md) &nbsp; / &nbsp; [**Repositories**](https://github.com/Mishkaaass?tab=repositories)
-
----
-
-## Systems I build
-
-### [FleetOps](https://github.com/Mishkaaass/fleet-management-platform) <sub>01 / SYSTEMS ENGINEERING</sub>
-
-<a href="https://github.com/Mishkaaass/fleet-management-platform"><img src="https://raw.githubusercontent.com/Mishkaaass/fleet-management-platform/302a10e8796ef002ec5b721a3c091e524800f8e6/fleetops-overview.png" width="100%" alt="FleetOps console captured during four-agent PostgreSQL browser acceptance"></a>
-
-Fleet operations without a collection of manual SSH sessions. A Python control plane sends scoped jobs to Linux agents, records their outcomes and manages progressive rollouts. If a canary fails, the system restores the expected version and independently verifies the machine state.
-
-<table>
-<tr>
-<td align="center" width="33%"><b>4 Linux agents</b><br><sub>isolated reference lab</sub></td>
-<td align="center" width="33%"><b>96 passing tests</b><br><sub>v1.0.0 release review</sub></td>
-<td align="center" width="33%"><b>15 guided milestones</b><br><sub>operator acceptance</sub></td>
-</tr>
-</table>
-
-<sub>Python · Go · Linux · gRPC · mTLS · PostgreSQL</sub>
-
-[**Repository →**](https://github.com/Mishkaaass/fleet-management-platform) &nbsp; [Release v1.0.0](https://github.com/Mishkaaass/fleet-management-platform/releases/tag/v1.0.0) &nbsp; [Browser acceptance](https://github.com/Mishkaaass/fleet-management-platform/actions/runs/50621794972) &nbsp; [Engineering notes](docs/ENGINEERING-GUIDE.md#fleetops)
-
----
-
-### [AutoGo](https://github.com/Mishkaaass/autogo) <sub>02 / PRODUCT ENGINEERING</sub>
-
-<table>
-<tr>
-<td width="56%" valign="middle">
-<a href="https://github.com/Mishkaaass/autogo#product-gallery"><img src="assets/autogo-ui-sequence.gif" width="100%" alt="Animated sequence of original AutoGo browser screenshots: service selection, checkout, customer tracking and provider screens"></a>
-</td>
-<td width="44%" valign="middle">
-
-A car-service marketplace with separate customer and provider experiences. The backend coordinates bookings, assignment, live status updates, work completion and simulated payments.
-
-The interesting part is keeping both sides consistent when requests fail, a client reconnects or an event is retried.
-
-<sub>React · TypeScript · NestJS · PostgreSQL · WebSockets</sub>
-
-[**Repository →**](https://github.com/Mishkaaass/autogo)
-
-[Mobile builds](https://github.com/Mishkaaass/autogo/actions/runs/49358253000) · [Integration](https://github.com/Mishkaaass/autogo/actions/runs/50624118320)
-
-</td>
-</tr>
-</table>
-
-<sub>Animated sequence assembled from the project's original browser captures; fictional demo data, earlier UI revisions, not a live screen recording.</sub>
-
----
-
-### Infrastructure, delivery & reliability
+## Projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
-
-### [CI/CD Lab](https://github.com/Mishkaaass/ci-cd-lab)
-
-<a href="https://github.com/Mishkaaass/ci-cd-lab"><img src="https://raw.githubusercontent.com/Mishkaaass/ci-cd-lab/e422b982eba2630e7523c5afc27139d4e88ae899/docs/assets/opsboard-showcase-preview.png" width="100%" alt="CI/CD Lab — project interface"></a>
-
-Reject a bad release before it takes traffic. Promote a healthy image, roll back, and reconcile Kubernetes state through GitOps.
-
-<sub>Docker · GitHub Actions · Kubernetes · Argo CD</sub>
-
-[Code](https://github.com/Mishkaaass/ci-cd-lab) · [Verified CI](https://github.com/Mishkaaass/ci-cd-lab/actions/runs/50622572986) · [CD](https://github.com/Mishkaaass/ci-cd-lab/actions/runs/50623045600)
-
+<a href="https://github.com/Mishkaaass/fleet-management-platform"><img src="https://raw.githubusercontent.com/Mishkaaass/fleet-management-platform/302a10e8796ef002ec5b721a3c091e524800f8e6/fleetops-overview.png" alt="FleetOps — original application preview" width="100%"></a>
+<h3><a href="https://github.com/Mishkaaass/fleet-management-platform">FleetOps</a></h3>
+<p><sub><b>LINUX FLEET MANAGEMENT</b></sub></p>
+<p>Control plane for Linux agents: inventory, scoped jobs, canary rollouts, rollback and verified recovery.</p>
+<p><sub>Python · Go · gRPC · PostgreSQL</sub></p>
+<p><a href="https://github.com/Mishkaaass/fleet-management-platform"><b>Explore repository →</b></a><br><a href="https://github.com/Mishkaaass/fleet-management-platform/releases/tag/v1.0.0">Release</a> · <a href="https://github.com/Mishkaaass/fleet-management-platform/actions/runs/50623246759">Checks</a></p>
 </td>
 <td width="50%" valign="top">
-
-### [Terraform AWS Lab](https://github.com/Mishkaaass/terraform-aws-lab)
-
-<a href="https://github.com/Mishkaaass/terraform-aws-lab"><img src="https://raw.githubusercontent.com/Mishkaaass/terraform-aws-lab/99e07e6174e9ebe90f725313a7cf28afb5a8b058/docs/assets/infrastructure-studio-system-map.png" width="100%" alt="Terraform AWS Lab — project interface"></a>
-
-Inspect network topology and permissions; plan, apply and verify infrastructure in an isolated AWS API emulator without touching a cloud account.
-
-<sub>Terraform · VPC · IAM · Floci</sub>
-
-[Code](https://github.com/Mishkaaass/terraform-aws-lab) · [Quality gates](https://github.com/Mishkaaass/terraform-aws-lab/actions/runs/50621922258)
-
+<a href="https://github.com/Mishkaaass/autogo"><img src="assets/autogo-preview.gif" alt="AutoGo — original application preview" width="100%"></a>
+<h3><a href="https://github.com/Mishkaaass/autogo">AutoGo</a></h3>
+<p><sub><b>FULL-STACK PRODUCT</b></sub></p>
+<p>Customer and partner apps for mobile car services, with booking, assignment, live status and completion.</p>
+<p><sub>React · NestJS · PostgreSQL · WebSockets</sub></p>
+<p><a href="https://github.com/Mishkaaass/autogo"><b>Explore repository →</b></a><br><a href="https://github.com/Mishkaaass/autogo#product-gallery">Gallery</a> · <a href="https://github.com/Mishkaaass/autogo/actions/runs/50624118320">Checks</a> · <a href="https://github.com/Mishkaaass/autogo/tree/main/mobile">Mobile</a></p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-
-### [Observability Platform](https://github.com/Mishkaaass/observability-platform)
-
-<a href="https://github.com/Mishkaaass/observability-platform"><img src="https://raw.githubusercontent.com/Mishkaaass/observability-platform/5461660a160883553141b360100d8bcdb4912911/docs/assets/control-center-dark.jpg" width="100%" alt="Observability Platform — project interface"></a>
-
-Create a failure, follow its metrics, logs and traces, then check whether service health has actually recovered.
-
-<sub>Prometheus · Grafana · Loki · Tempo · OpenTelemetry</sub>
-
-[Code](https://github.com/Mishkaaass/observability-platform) · [Current maintenance](https://github.com/Mishkaaass/observability-platform/pull/31)
-
+<a href="https://github.com/Mishkaaass/ci-cd-lab"><img src="assets/delivery-preview.gif" alt="CI/CD Lab — original application preview" width="100%"></a>
+<h3><a href="https://github.com/Mishkaaass/ci-cd-lab">CI/CD Lab</a></h3>
+<p><sub><b>DELIVERY ENGINEERING</b></sub></p>
+<p>Block unhealthy releases, switch traffic safely, prove rollback and reconcile Kubernetes state.</p>
+<p><sub>Docker · GitHub Actions · Kubernetes · Argo CD</sub></p>
+<p><a href="https://github.com/Mishkaaass/ci-cd-lab"><b>Explore repository →</b></a><br><a href="https://github.com/Mishkaaass/ci-cd-lab/actions/runs/50622572986">CI</a> · <a href="https://github.com/Mishkaaass/ci-cd-lab/actions/runs/50623045600">CD</a></p>
 </td>
 <td width="50%" valign="top">
-
-### [Event-Driven Platform](https://github.com/Mishkaaass/event-driven-platform)
-
-<a href="https://github.com/Mishkaaass/event-driven-platform"><img src="https://raw.githubusercontent.com/Mishkaaass/event-driven-platform/a37af0b827a4cf8bc47f118aafe5e9994f2fcf6a/docs/assets/engineering-studio.png" width="100%" alt="Event-Driven Platform — project interface"></a>
-
-Crash a consumer after a database commit, replay the Kafka event, and verify the business effect happens only once.
-
-<sub>Kafka · Python · FastAPI · PostgreSQL</sub>
-
-[Code](https://github.com/Mishkaaass/event-driven-platform) · [Current maintenance](https://github.com/Mishkaaass/event-driven-platform/pull/13)
-
+<a href="https://github.com/Mishkaaass/terraform-aws-lab"><img src="https://raw.githubusercontent.com/Mishkaaass/terraform-aws-lab/99e07e6174e9ebe90f725313a7cf28afb5a8b058/docs/assets/infrastructure-studio-system-map.png" alt="Terraform AWS Lab — original application preview" width="100%"></a>
+<h3><a href="https://github.com/Mishkaaass/terraform-aws-lab">Terraform AWS Lab</a></h3>
+<p><sub><b>INFRASTRUCTURE AS CODE</b></sub></p>
+<p>Explore VPC and IAM boundaries, apply and inspect infrastructure in an isolated AWS API emulator.</p>
+<p><sub>Terraform · VPC · IAM · Floci</sub></p>
+<p><a href="https://github.com/Mishkaaass/terraform-aws-lab"><b>Explore repository →</b></a><br><a href="https://github.com/Mishkaaass/terraform-aws-lab/actions/runs/50621922258">CI</a> · <a href="https://github.com/Mishkaaass/terraform-aws-lab/actions/runs/50622088698">CD</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Mishkaaass/observability-platform"><img src="https://raw.githubusercontent.com/Mishkaaass/observability-platform/5461660a160883553141b360100d8bcdb4912911/docs/assets/control-center.jpg" alt="Observability Platform — original application preview" width="100%"></a>
+<h3><a href="https://github.com/Mishkaaass/observability-platform">Observability Platform</a></h3>
+<p><sub><b>SITE RELIABILITY</b></sub></p>
+<p>Generate failures, follow metrics, logs and traces, and prove service recovery with real signals.</p>
+<p><sub>Prometheus · Grafana · Loki · Tempo · OpenTelemetry</sub></p>
+<p><a href="https://github.com/Mishkaaass/observability-platform"><b>Explore repository →</b></a><br><a href="https://github.com/Mishkaaass/observability-platform/actions/runs/50637408248">Verified PR checks</a> · <a href="https://github.com/Mishkaaass/observability-platform/actions/runs/50638692715">Main run</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/Mishkaaass/event-driven-platform"><img src="assets/events-preview.gif" alt="Event-Driven Platform — original application preview" width="100%"></a>
+<h3><a href="https://github.com/Mishkaaass/event-driven-platform">Event-Driven Platform</a></h3>
+<p><sub><b>DISTRIBUTED SYSTEMS</b></sub></p>
+<p>Crash a consumer between database and offset commits, replay Kafka events and verify deduplication.</p>
+<p><sub>Kafka · Python · FastAPI · PostgreSQL</sub></p>
+<p><a href="https://github.com/Mishkaaass/event-driven-platform"><b>Explore repository →</b></a><br><a href="https://github.com/Mishkaaass/event-driven-platform/actions/runs/50637365864">CI/CD</a> · <a href="https://github.com/Mishkaaass/event-driven-platform/releases">Releases</a></p>
 </td>
 </tr>
 </table>
 
-**[DevSecOps Starter Template](https://github.com/Mishkaaass/devops-starter-template)** — a reusable FastAPI starting point with a local development environment, containers and seven automated quality and security gates. [CI/CD](https://github.com/Mishkaaass/devops-starter-template/actions/runs/50621927593)
+### [DevSecOps Starter Template](https://github.com/Mishkaaass/devops-starter-template)
 
-<sub>All six system previews come from the repositories themselves. They show local demonstration environments, not production customer data.</sub>
+A reusable FastAPI service template with containers, test automation, vulnerability scanning and a verified release pipeline. [Code and setup](https://github.com/Mishkaaass/devops-starter-template) · [CI/CD](https://github.com/Mishkaaass/devops-starter-template/actions/runs/50621927593)
 
-## What I work with
+<sub>Click any project preview to open its source repository. Previews are existing local-demo captures; animated previews use cropped or arranged still captures, not screen recordings.</sub>
 
-| Area | Tools |
+<img src="assets/signal-divider.svg" alt="" width="100%">
+
+## Tech stack
+
+<img src="assets/technology-grid.svg" alt="Linux, Python, Go, TypeScript, Docker, Kubernetes, Terraform, GitHub Actions, PostgreSQL, Kafka, Prometheus, Grafana" width="100%">
+
+| Software &amp; systems | Infrastructure &amp; reliability |
 | :--- | :--- |
-| **Software** | Python, Go, TypeScript, FastAPI, NestJS, REST, gRPC |
-| **Systems** | Linux, shell, systemd, SSH, embedded-system integration, provisioning |
-| **Data & events** | PostgreSQL, Kafka |
-| **Infrastructure** | Docker, Kubernetes, Terraform, networking |
-| **Delivery & reliability** | GitHub Actions, Argo CD, Prometheus, Grafana, OpenTelemetry |
+| Python · Go · TypeScript · FastAPI · NestJS · React | Docker · Kubernetes · Terraform · Argo CD |
+| Linux · systemd · SSH · shell · embedded integration | GitHub Actions · Prometheus · Grafana · Loki · Tempo |
+| PostgreSQL · Kafka · REST · gRPC | OpenTelemetry · networking · release security |
 
-## Engineering notes
+## How I build
 
-I keep the longer explanations out of the profile. The [**engineering guide**](docs/ENGINEERING-GUIDE.md) covers the architecture, data flow, failure scenarios and verification steps for each repository.
+<img src="assets/engineering-flow.svg" alt="Build, verify, deliver, observe, recover — a conceptual engineering workflow" width="100%">
 
-Some of the questions I worked through:
+I care about what a system actually does when a process crashes, a dependency fails or a release needs to be reverted. Each project contains its own setup instructions, architecture and verification evidence.
 
-- How do you prove a rollback restored the machine, rather than just returning exit code zero?
-- What happens when a consumer commits to the database but crashes before committing its Kafka offset?
-- When should a deployment switch traffic, and when should it leave the working version alone?
+[**Engineering guide →**](docs/ENGINEERING-GUIDE.md) — component breakdowns, failure scenarios, testing and implementation notes.
 
 <details>
-<summary>Reproducing the systems and interpreting the evidence</summary>
+<summary><b>Three engineering exercises to explore</b></summary>
 
-These are independent engineering projects. The documented reference environments use isolated local workloads and fictional data. AutoGo commerce flows are simulated; the Terraform AWS path uses an emulator. Native macOS and Windows support varies by repository. Historical test runs are evidence for the linked revision, not a current security certification. The two monitoring repositories have ongoing upstream dependency remediation; see their linked maintenance PRs. No paid account or production infrastructure is needed for the local reference labs.
+- [FleetOps](https://github.com/Mishkaaass/fleet-management-platform): verify the machine state independently of the command result.
+- [CI/CD Lab](https://github.com/Mishkaaass/ci-cd-lab): reject a failed candidate without disturbing the working version.
+- [Event-Driven Platform](https://github.com/Mishkaaass/event-driven-platform): inspect the crash window between a database commit and a Kafka offset commit.
 
 </details>
 
-<sub>Build notes, launch instructions and verification are in the individual repositories.</sub>
+<details>
+<summary>Environment and verification</summary>
+
+The seven projects are independent local reference implementations using fictional data. AutoGo payments are simulated, and the Terraform local lab emulates AWS APIs. The monitoring projects use a reviewed shared Grafana source image; see [its source and integration evidence](https://github.com/Mishkaaass/event-driven-platform/actions/runs/50633125205) and each repository's security policy. Linux/amd64 is the verified reference for that custom image; native arm64 is not certified. CI evidence refers to the linked revision, not a production security certification. See each repository for platform support and setup instructions.
+
+</details>
+
+<img src="assets/signal-divider.svg" alt="" width="100%">
+
+<sub>Original media · source code and reproducible local systems · Moshe Bogo</sub>

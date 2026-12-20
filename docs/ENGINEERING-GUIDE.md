@@ -96,7 +96,7 @@ Synthetic data and test payments; no real commercial deployment or App Store pub
 
 ## CI/CD Lab
 
-[Source and README](https://github.com/Mishkaaass/ci-cd-lab) · [7/7 maintenance PR gates](https://github.com/Mishkaaass/ci-cd-lab/actions/runs/50618327984) · [CD run](https://github.com/Mishkaaass/ci-cd-lab/actions/runs/50619291578)
+[Source and README](https://github.com/Mishkaaass/ci-cd-lab) · [Verified main CI](https://github.com/Mishkaaass/ci-cd-lab/actions/runs/50622572986) · [CD run](https://github.com/Mishkaaass/ci-cd-lab/actions/runs/50623045600)
 
 ### CI/CD Lab: problem and value
 
@@ -222,7 +222,7 @@ A restart is an action; restored latency, errors and health provide evidence of 
 
 ### Observability Platform: scope and limitations
 
-Historical acceptance is not current clearance. Full updated runtime still blocked by Grafana plugin vulnerability checks; no exceptions added.
+The shared Grafana source image passed both stack integrations and was published in [run 50633125205](https://github.com/Mishkaaass/event-driven-platform/actions/runs/50633125205). The protected maintenance PR passed [all seven checks](https://github.com/Mishkaaass/observability-platform/actions/runs/50637408248) and merged. [Post-merge CI/CD](https://github.com/Mishkaaass/observability-platform/actions/runs/50638692715) records current main evidence. Two Tempo pseudo-version findings have an exact-image, source-proven fixed-status review; raw findings remain visible. Linux/amd64 is the verified reference.
 
 ---
 
@@ -266,13 +266,13 @@ A way to isolate invalid or repeatedly failing events with enough context to inv
 
 ### Event-Driven Platform: scope and limitations
 
-Real local Kafka/PostgreSQL lab, not a production cluster. Current Grafana plugin security blocker remains open.
+Real local Kafka/PostgreSQL lab, not a production cluster. The shared Grafana image and its evidence-scoped review passed [main CI/CD](https://github.com/Mishkaaass/event-driven-platform/actions/runs/50637365864) after protected merge. See SECURITY.md and image sources in the repository.
 
 ---
 
 ## DevSecOps Starter Template
 
-[Source and README](https://github.com/Mishkaaass/devops-starter-template) · [Passing CI/CD](https://github.com/Mishkaaass/devops-starter-template/actions/runs/50343858672) · [README verification](https://github.com/Mishkaaass/devops-starter-template/actions/runs/50621676991)
+[Source and README](https://github.com/Mishkaaass/devops-starter-template) · [Passing CI/CD](https://github.com/Mishkaaass/devops-starter-template/actions/runs/50621927593) · [README verification](https://github.com/Mishkaaass/devops-starter-template/actions/runs/50621676991)
 
 ### DevSecOps Starter Template: problem and value
 
