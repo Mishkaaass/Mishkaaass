@@ -6,7 +6,7 @@ Original repository screenshots and animated sequences of still captures. Each p
 
 ## FleetOps
 
-[<img src="https://raw.githubusercontent.com/Mishkaaass/fleet-management-platform/302a10e8796ef002ec5b721a3c091e524800f8e6/fleetops-overview.png" alt="FleetOps — original application preview" width="100%">](https://github.com/Mishkaaass/fleet-management-platform)
+[<img src="../assets/showcase/fleet.png" alt="FleetOps — original application preview" width="100%">](https://github.com/Mishkaaass/fleet-management-platform)
 
 Linux fleet management · scoped jobs, canary rollouts and verified recovery.
 
@@ -30,7 +30,7 @@ Quality gates, blue/green delivery, safe rollback and Kubernetes reconciliation.
 
 ## Terraform AWS Lab
 
-[<img src="https://raw.githubusercontent.com/Mishkaaass/terraform-aws-lab/99e07e6174e9ebe90f725313a7cf28afb5a8b058/docs/assets/infrastructure-studio-system-map.png" alt="Terraform AWS Lab — original application preview" width="100%">](https://github.com/Mishkaaass/terraform-aws-lab)
+[<img src="../assets/showcase/terraform.png" alt="Terraform AWS Lab — original application preview" width="100%">](https://github.com/Mishkaaass/terraform-aws-lab)
 
 Isolated infrastructure-as-code lab for VPC, IAM and AWS API emulation.
 
@@ -38,7 +38,7 @@ Isolated infrastructure-as-code lab for VPC, IAM and AWS API emulation.
 
 ## Observability Platform
 
-[<img src="https://raw.githubusercontent.com/Mishkaaass/observability-platform/5461660a160883553141b360100d8bcdb4912911/docs/assets/control-center.jpg" alt="Observability Platform — original application preview" width="100%">](https://github.com/Mishkaaass/observability-platform)
+[<img src="../assets/showcase/observability.jpg" alt="Observability Platform — original application preview" width="100%">](https://github.com/Mishkaaass/observability-platform)
 
 Diagnose controlled failures through metrics, logs and distributed traces.
 
@@ -53,6 +53,10 @@ Kafka event processing, crash recovery, replay and deduplication.
 [Source & setup](https://github.com/Mishkaaass/event-driven-platform) · [Verification](https://github.com/Mishkaaass/event-driven-platform/actions/runs/50637365864)
 
 ## DevSecOps Starter
+
+[<img src="../assets/showcase/starter-evidence.svg" width="320" alt="Recorded CI evidence: 8 of 8 jobs passed in run 50621927593">](https://github.com/Mishkaaass/devops-starter-template/actions/runs/50621927593/jobs)
+
+Historical CI evidence graphic, not an application screenshot.
 
 [Source & setup](https://github.com/Mishkaaass/devops-starter-template) · [Verification](https://github.com/Mishkaaass/devops-starter-template/actions/runs/50621927593)
 

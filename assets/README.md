@@ -19,3 +19,15 @@ The `control-*.svg` files are original self-contained SVG illustrations. The hea
 ## Studio visual identity
 
 The ten `studio-*.svg` illustrations are self-contained, locally stored SVGs. The seven module previews use distinct conceptual animations: fleet signal routing, provider navigation, CI/CD gates, network layers, telemetry signals, event transport and code scanning. The hero uses flowing lines; the technology strip reuses the previously attributed Simple Icons marks; the engineering workflow illustrates a conceptual sequence. Motion is decorative, with static fallbacks and reduced-motion support in compatible browsers. The original application captures are linked from `docs/PROJECT-GALLERY.md`. No new metrics or live status are depicted.
+
+## Compact showcase
+
+The following original screenshots are byte-for-byte copies of public repository media; they retain their original resolution and are displayed with a compact width on the profile:
+
+- [FleetOps original](https://github.com/Mishkaaass/fleet-management-platform/blob/302a10e8796ef002ec5b721a3c091e524800f8e6/fleetops-overview.png) — `showcase/fleet.png`, blob `f6356950af18a75b4840f1b74695bd85049f252f`.
+- [Terraform original](https://github.com/Mishkaaass/terraform-aws-lab/blob/99e07e6174e9ebe90f725313a7cf28afb5a8b058/docs/assets/infrastructure-studio-system-map.png) — `showcase/terraform.png`, blob `0074df76ffc6f6eab00a454a73d32913d19639a5`.
+- [Observability original](https://github.com/Mishkaaass/observability-platform/blob/5461660a160883553141b360100d8bcdb4912911/docs/assets/control-center.jpg) — `showcase/observability.jpg`, blob `6b0ed30fa10a0e6f700f2880225520a9da37be4f`.
+
+AutoGo, CI/CD Lab and Event-Driven use the previously documented original-capture GIFs. The starter template does not have an original application screenshot in its current repository tree; its evidence graphic records eight completed successful jobs (API and browser security, Isolated API attack scan, Code quality, Python tests, Dependency security, Container security, Secret security, Publish Docker image) in [run 50621927593](https://github.com/Mishkaaass/devops-starter-template/actions/runs/50621927593). It is a historical summary, not a screenshot or current/live status.
+
+The new hero, seven compact project motion graphics and signature strip are original self-contained SVG artwork. The technology strip is unchanged. These illustrations are conceptual and support reduced motion in compatible browsers. No external animation services, JavaScript or workflows are required.
