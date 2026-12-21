@@ -4,6 +4,18 @@ Original repository screenshots and animated sequences of still captures. Each p
 
 [Back to profile](../README.md)
 
+## Cloud-Native Platform
+
+[<img src="../assets/showcase/cloud-native.svg" width="480" alt="Conceptual animated Kubernetes topology, not a screenshot">](https://github.com/Mishkaaass/cloud-native-platform)
+
+Operate an isolated real Kubernetes cluster with live workload status, CPU-driven HPA, authenticated internal service access, canary promotion, readiness failure, rollback and exact-revision Argo CD drift repair. Terraform describes a candidate EKS foundation; no AWS resources were provisioned.
+
+**Actual browser evidence:** [Hosted Helm and GitOps verification](https://github.com/Mishkaaass/cloud-native-platform/actions/runs/50757388854) · [Original operator-console screenshots and JSON archive](https://github.com/Mishkaaass/cloud-native-platform/actions/runs/50757388854/artifacts/17420211329) (limited retention) · [Diagnostic-fix acceptance](https://github.com/Mishkaaass/cloud-native-platform/actions/runs/50768599011).
+
+**Stable v1.0.0 workload capture:** [<img src="https://github.com/Mishkaaass/cloud-native-platform/releases/download/v1.0.0/v1-1440.png" width="100%" alt="Original stable v1.0.0 Dispatch workload browser capture">](https://github.com/Mishkaaass/cloud-native-platform/releases/tag/v1.0.0)
+
+[Source &amp; setup](https://github.com/Mishkaaass/cloud-native-platform) · [Stable release](https://github.com/Mishkaaass/cloud-native-platform/releases/tag/v1.0.0). The console evidence is from main commit `52a68aa93e223d97a4a99a5d6e77763157a06f87`, not from the published v1.0.0 workload release. Independent local console acceptance is pending; local workload acceptance previously passed.
+
 ## FleetOps
 
 [<img src="../assets/showcase/fleet.png" alt="FleetOps — original application preview" width="100%">](https://github.com/Mishkaaass/fleet-management-platform)

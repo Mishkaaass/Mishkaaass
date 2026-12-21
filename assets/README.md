@@ -39,3 +39,7 @@ The new hero, seven compact project motion graphics and signature strip are orig
 ## Orbital identity
 
 `showcase/orbital-hero.svg` uses an original mathematical torus knot projected into 3D, with a full 18-second rotation, traveling particles and static reduced-motion fallback. It contains only local SVG artwork, no script or external resources. The main README returns to the compact showcase layout from commit `9d6a628dff0b5b98ce75ceacb03af53f879bb1d0`; the earlier terminal, divider and recovery assets are retained for history but not displayed. The project table, screenshot provenance and verification links are unchanged.
+
+## Cloud-Native Platform
+
+`showcase/cloud-native.svg` is original conceptual topology artwork with decorative signal motion and a static reduced-motion fallback. It does not depict live telemetry or a captured UI. The gallery links to the original verified hosted console screenshot archive in [run 50757388854](https://github.com/Mishkaaass/cloud-native-platform/actions/runs/50757388854) and the independently verified stable v1.0.0 [workload screenshot](https://github.com/Mishkaaass/cloud-native-platform/releases/download/v1.0.0/v1-1440.png). Hosted artifacts have limited retention. The stable release capture is not the newer operator console. No third-party animation service is used.

@@ -1,6 +1,6 @@
 # Engineering guide — Moshe Bogo
 
-A practical walkthrough of the seven independent engineering projects. Use this to prepare for technical interviews or to reproduce the engineering exercises. Each linked repository is authoritative for its actual startup commands, constraints and verification.
+A practical walkthrough of the eight independent engineering projects. Use this to prepare for technical interviews or to reproduce the engineering exercises. Each linked repository is authoritative for its actual startup commands, constraints and verification.
 
 ## Read this first
 
@@ -313,6 +313,42 @@ No. Deployment context, configuration, identities and operational acceptance sti
 Reference starting point; real production projects require their own threat model, infrastructure and acceptance.
 
 
+## Cloud-Native Platform
+
+[Source and README](https://github.com/Mishkaaass/cloud-native-platform) · [Stable v1.0.0](https://github.com/Mishkaaass/cloud-native-platform/releases/tag/v1.0.0) · [Hosted console acceptance](https://github.com/Mishkaaass/cloud-native-platform/actions/runs/50757388854) · [Latest diagnostic-fix PR verification](https://github.com/Mishkaaass/cloud-native-platform/actions/runs/50768599011)
+
+### Cloud-Native Platform: problem and value
+
+A container image does not provide workload scheduling, service discovery, least-privilege communication, scaling or recovery by itself. This lab makes those separate responsibilities observable and experimentally verifiable without spending money on cloud infrastructure.
+
+### Cloud-Native Platform: end-to-end flow
+
+```text
+Client -> Kubernetes Service -> ready Go gateway Pods -> authenticated private inventory Service
+HPA -> observed CPU utilization -> Deployment replicas
+Helm -> controlled release / readiness-gated rollback
+Argo CD -> exact Git revision -> live-state reconciliation (separate GitOps lab)
+Terraform -> candidate VPC / EKS / IAM / KMS / ECR design
+```
+
+The local console reads observed Kubernetes objects and invokes allowlisted, ownership-scoped drills. It shows Secret references, never Secret values. Run the isolation check, delete one gateway Pod through the recovery drill, generate bounded CPU load, measure a canary, then deliberately reject a broken readiness release. Use a separate GitOps-owned cluster for selector drift and reconciliation.
+
+### Cloud-Native Platform: interview questions
+
+**What decides whether a Pod receives traffic?** Readiness and Service selection determine ready endpoints; a running container alone is insufficient.
+
+**What is HPA measuring?** CPU utilization relative to resource requests, not a percentage of the entire machine. HPA adds workload replicas, not nodes.
+
+**Why distinguish Helm and Argo ownership?** One desired-state owner prevents competing controllers. Helm atomic rollback and Argo live-state reconciliation are different mechanisms.
+
+**What does the security drill prove?** The paired same-node authorized control and restricted probe establish the observed network behavior in the actual local cluster. A Secret reference is not proof of rotation or external vault integration.
+
+### Cloud-Native Platform: scope and limitations
+
+Linux/amd64 is the verified reference. No live EKS deployment, cloud cost, external vault, production certification or real AWS apply. Mocked Terraform contracts are not cloud acceptance. The v1.0.0 release has independent local workload verification; newer console acceptance has passed hosted CI and remains pending independent local review. See the repository for current requirements and environmental blockers.
+
+---
+
 ## A useful study order
 
 1. **Starter template:** run the app, follow source → test → container → verification.
@@ -322,6 +358,7 @@ Reference starting point; real production projects require their own threat mode
 5. **Observability:** correlate a controlled incident with telemetry and recovery.
 6. **AutoGo:** connect backend correctness to the customer/provider experience.
 7. **FleetOps:** explain identity, scoped operations, state persistence and rollback across machines.
+8. **Cloud-Native Platform:** explain readiness, Services, HPA, policies, progressive release and GitOps ownership.
 
 For every lab, be able to explain the problem, draw the flow from memory, identify the failure boundary, reproduce one failure, and state what the evidence proves and does not prove.
 
