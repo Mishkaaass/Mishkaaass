@@ -11,9 +11,9 @@ I build software and automation for real operational problems — from Linux sys
 <td width="29%" align="center" valign="middle"><a href="docs/PROJECT-GALLERY.md#cloud-native-platform"><img src="assets/showcase/cloud-native.svg" width="196" alt="Cloud-Native Platform — conceptual animated Kubernetes topology"></a></td>
 <td width="71%" valign="middle">
 <b><a href="https://github.com/Mishkaaass/cloud-native-platform">Cloud-Native Platform</a></b><br>
-Operate a real local Kubernetes cluster: live autoscaling, isolated networks, canary delivery, rollback and GitOps drift repair.<br>
-<sub>Kubernetes · Helm · Argo CD · Terraform · EKS design · IAM</sub><br>
-<sub><a href="https://github.com/Mishkaaass/cloud-native-platform">Source &amp; setup</a> · <a href="https://github.com/Mishkaaass/cloud-native-platform/actions/runs/50757388854">Console checks</a> · <a href="docs/PROJECT-GALLERY.md#cloud-native-platform">Gallery</a> · <a href="https://github.com/Mishkaaass/cloud-native-platform/releases/tag/v1.0.0">Stable v1.0.0</a></sub>
+Operate a real local Kubernetes cluster: external secret rotation, live autoscaling, isolated networks, canary delivery, rollback and GitOps drift repair.<br>
+<sub>Kubernetes · Helm · OpenBao · External Secrets Operator · Argo CD · Terraform</sub><br>
+<sub><a href="https://github.com/Mishkaaass/cloud-native-platform">Source &amp; setup</a> · <a href="https://github.com/Mishkaaass/cloud-native-platform/actions/runs/50794730846">Verified workshop</a> · <a href="docs/PROJECT-GALLERY.md#cloud-native-platform">Gallery</a> · <a href="https://github.com/Mishkaaass/cloud-native-platform/releases/tag/v1.0.0">Stable v1.0.0</a></sub>
 </td>
 </tr>
 <tr>
@@ -107,7 +107,7 @@ I focus on reliable delivery, reproducible environments and systems that can be 
 <details>
 <summary>Environment, verification and media notes</summary>
 
-The eight projects are independent local reference implementations using fictional data. Cloud-Native Platform runs real Kubernetes locally; its EKS configuration is a cloud design and mock-tested Terraform contract, not a deployed AWS environment. The newer operator console is on main with historical hosted acceptance evidence; v1.0.0 is the published stable release. AutoGo payments are simulated, and the Terraform lab emulates AWS APIs. The monitoring projects use a reviewed shared Grafana source image; see [integration evidence](https://github.com/Mishkaaass/event-driven-platform/actions/runs/50633125205) and repository security policies. Linux/amd64 is the verified reference for that custom image; native arm64 is not certified. CI evidence refers to the linked revision, not a production security certification. Each repository documents setup and platform support.
+The eight projects are independent local reference implementations using fictional data. Cloud-Native Platform runs real Kubernetes locally; its EKS configuration is a cloud design and mock-tested Terraform contract, not a deployed AWS environment. The external-secret operator console and cross-platform setup are merged on main. The latest successful pull-request run verifies real rotation, recovery, autoscaling and delivery; exact-main CI and independent local release acceptance are separate gates. v1.0.0 remains the published stable workload release. AutoGo payments are simulated, and the Terraform lab emulates AWS APIs. The monitoring projects use a reviewed shared Grafana source image; see [integration evidence](https://github.com/Mishkaaass/event-driven-platform/actions/runs/50633125205) and repository security policies. Linux/amd64 is the verified reference for that custom image; native arm64 is not certified. CI evidence refers to the linked revision, not a production security certification. Each repository documents setup and platform support.
 
 Original captures are displayed at a compact size. The Cloud-Native card is a conceptual animated topology, not a screenshot; the gallery links to the original hosted operator-console captures and stable workload release assets. GIFs are sequences of real still captures rather than live recordings. Motion graphics illustrate concepts, not live telemetry. The starter template's evidence graphic summarizes the historical run linked in its row and is not a screenshot. See [media provenance](assets/README.md).
 
