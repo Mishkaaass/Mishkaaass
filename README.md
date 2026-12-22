@@ -12,7 +12,7 @@ I build software and automation for real operational problems — from Linux sys
 <td width="71%" valign="middle">
 <b><a href="https://github.com/Mishkaaass/cloud-native-platform">Cloud-Native Platform</a></b><br>
 Operate a real local Kubernetes cluster through guided experiments and a live process terminal: external secret rotation, autoscaling, isolation, canary, rollback and GitOps.<br>
-<sub>Kubernetes · Helm · OpenBao · External Secrets Operator · Argo CD · Terraform</sub><br>
+<sub>Kubernetes · Go · Helm · Argo CD · Terraform · OpenBao · External Secrets Operator (ESO)</sub><br>
 <sub><a href="https://github.com/Mishkaaass/cloud-native-platform">Source &amp; setup</a> · <a href="https://github.com/Mishkaaass/cloud-native-platform/actions/runs/50808654929/artifacts/17442846280">Real console evidence</a> · <a href="docs/PROJECT-GALLERY.md#cloud-native-platform">Gallery</a> · <a href="https://github.com/Mishkaaass/cloud-native-platform/releases/tag/v1.0.0">Stable v1.0.0</a></sub>
 </td>
 </tr>
@@ -32,7 +32,7 @@ Linux fleet control, canary rollouts and verified recovery.<br>
 <a href="https://github.com/Mishkaaass/autogo"><img src="assets/showcase/motion-auto.svg" width="76" align="right" alt="AutoGo — conceptual animation"></a>
 <b><a href="https://github.com/Mishkaaass/autogo">AutoGo</a></b><br>
 On-demand automotive services, customer and partner apps, and live tracking.<br>
-<sub>React · NestJS · PostgreSQL · WebSockets</sub><br>
+<sub>React · NestJS · PostgreSQL · WebSockets · Terraform · Android · iOS</sub><br>
 <sub><a href="https://github.com/Mishkaaass/autogo">Source &amp; setup</a> · <a href="https://github.com/Mishkaaass/autogo/actions/runs/50624118320">Checks</a> · <a href="docs/PROJECT-GALLERY.md#autogo">Gallery</a> · <a href="https://github.com/Mishkaaass/autogo/tree/main/mobile">Mobile</a></sub>
 </td>
 </tr>
@@ -94,7 +94,14 @@ Reusable backend service with testing, image scanning and release automation.<br
 
 <img src="assets/studio-stack.svg" width="100%" alt="Linux, Python, Go, TypeScript, Docker, Kubernetes, Terraform, GitHub Actions, PostgreSQL, Kafka, Prometheus and Grafana">
 
-<sub>Also: FastAPI · NestJS · React · Argo CD · OpenTelemetry · systemd · SSH · gRPC</sub>
+<sub><strong>Cloud platform & secret management</strong></sub>
+
+[![Helm](https://img.shields.io/badge/Helm-0F1689?style=flat&logo=helm&logoColor=white)](https://github.com/Mishkaaass/cloud-native-platform/tree/main/charts/platform)
+[![Argo CD](https://img.shields.io/badge/Argo%20CD-EF7B4D?style=flat&logo=argo&logoColor=white)](https://github.com/Mishkaaass/cloud-native-platform/tree/main/gitops)
+[![OpenBao](https://img.shields.io/badge/OpenBao-44546A?style=flat)](https://github.com/Mishkaaass/cloud-native-platform/blob/main/docs/SECRETS.md)
+[![External Secrets Operator (ESO)](https://img.shields.io/badge/External%20Secrets%20Operator%20(ESO)-147D92?style=flat)](https://github.com/Mishkaaass/cloud-native-platform/blob/main/docs/SECRETS.md)
+
+<sub>Also: FastAPI · NestJS · React · OpenTelemetry · systemd · SSH · gRPC</sub>
 
 ## Engineering approach
 
