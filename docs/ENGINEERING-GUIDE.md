@@ -1,6 +1,6 @@
 # Engineering guide — Moshe Bogo
 
-A practical walkthrough of the eight independent engineering projects. Use this to prepare for technical interviews or to reproduce the engineering exercises. Each linked repository is authoritative for its actual startup commands, constraints and verification.
+A practical walkthrough of the nine independent engineering projects. Use this to prepare for technical interviews or to reproduce the engineering exercises. Each linked repository is authoritative for its actual startup commands, constraints and verification.
 
 ## Read this first
 
@@ -349,6 +349,45 @@ Linux/amd64 is the verified reference. No live EKS deployment, cloud cost, exter
 
 ---
 
+## High-Performance Backend · PerfLab
+
+[Source and README](https://github.com/Mishkaaass/high-performance-backend) · [Protected main acceptance](https://github.com/Mishkaaass/high-performance-backend/actions/runs/51579937692) · [Workshop](https://github.com/Mishkaaass/high-performance-backend/blob/main/docs/WORKSHOP.md) · [Hebrew learning guide](https://github.com/Mishkaaass/high-performance-backend/blob/main/docs/LEARN-HE.md)
+
+### Problem and value
+
+A marketplace repeatedly reads popular products. Full scans waste database work; unbounded concurrency and simultaneous cache misses can overload downstream dependencies. Performance engineering must preserve the business result, not simply increase a throughput counter.
+
+### End-to-end flow
+
+```text
+Browser / Go / k6 → HTTP or protobuf gRPC → bounded admission → quote service
+Baseline → PostgreSQL sequential scan
+Indexed  → PostgreSQL primary-key lookup
+Cached   → Redis TTL lookup → coalesced miss → bounded indexed fallback
+```
+
+All paths return the same SKU, quantity, total and availability decision. The immutable synthetic catalog has 100,000 rows. Independent counters and real query plans expose the work; opt-in pprof samples the Go process.
+
+### Hands-on verification
+
+Run the real stack, compare the same request count across all paths, inspect one quote, repeat a hot SKU, increase concurrency, and run the cache-outage drill. Use the CLI or k6 to control offered rate; the browser is a bounded closed-loop workload. Compare errors and drops before claiming a latency improvement.
+
+### Interview questions
+
+**Why can an index outperform a cache?** A small indexed query may cost less than network and serialization overhead. Cache hit rate and database reads must be evaluated separately from response latency.
+
+**What is backpressure?** Bound in-flight work and reject excess demand instead of letting queue growth exhaust the service. Rate limits and concurrency limits are distinct.
+
+**What is a cache stampede?** Concurrent misses for a key can multiply database work; coalescing shares the fill while bounded fallback protects the database.
+
+**Does a 27.2x p95 latency ratio imply 27.2x capacity?** No. The short local test used an identical 100 offered requests/s. Capacity and whole-stack resource use require further controlled measurements.
+
+### Scope
+
+Verified Linux/amd64 local teaching lab; no production customer data, network exposure, TLS/user-auth claim, cloud deployment or signed registry-image attestation. Native macOS/Windows acceptance remains unverified.
+
+---
+
 ## A useful study order
 
 1. **Starter template:** run the app, follow source → test → container → verification.
@@ -359,6 +398,7 @@ Linux/amd64 is the verified reference. No live EKS deployment, cloud cost, exter
 6. **AutoGo:** connect backend correctness to the customer/provider experience.
 7. **FleetOps:** explain identity, scoped operations, state persistence and rollback across machines.
 8. **Cloud-Native Platform:** explain readiness, Services, HPA, policies, progressive release and GitOps ownership.
+9. **High-Performance Backend:** measure query plans, cache behavior, tail latency, admission and failure recovery.
 
 For every lab, be able to explain the problem, draw the flow from memory, identify the failure boundary, reproduce one failure, and state what the evidence proves and does not prove.
 

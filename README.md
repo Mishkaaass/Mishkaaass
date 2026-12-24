@@ -8,6 +8,15 @@ I build software and automation for real operational problems — from Linux sys
 
 <table>
 <tr>
+<td width="29%" align="center" valign="middle"><a href="docs/PROJECT-GALLERY.md#high-performance-backend"><img src="https://raw.githubusercontent.com/Mishkaaass/high-performance-backend/88572f786b365572a6a6558a67c137b6706127e5/docs/media/workshop-preview.gif" width="196" alt="PerfLab — actual completed performance experiments, screenshot montage"></a></td>
+<td width="71%" valign="middle">
+<b><a href="https://github.com/Mishkaaass/high-performance-backend">High-Performance Backend · PerfLab</a></b><br>
+Measure indexed lookups, cache-aside, bounded concurrency and recovery on a real 100,000-product catalog. Guided workshop; 5,400/5,400 correct local fixed-rate responses.<br>
+<sub>Go · PostgreSQL · Redis · gRPC · k6 · pprof · Docker</sub><br>
+<sub><a href="https://github.com/Mishkaaass/high-performance-backend">Source &amp; setup</a> · <a href="https://github.com/Mishkaaass/high-performance-backend/actions/runs/51579937692">Checks</a> · <a href="docs/PROJECT-GALLERY.md#high-performance-backend">Gallery</a> · <a href="https://github.com/Mishkaaass/high-performance-backend/releases">Releases</a></sub>
+</td>
+</tr>
+<tr>
 <td width="29%" align="center" valign="middle"><a href="docs/PROJECT-GALLERY.md#cloud-native-platform"><img src="https://raw.githubusercontent.com/Mishkaaass/cloud-native-platform/358e67c2fca96693c2ac9a6b41bff71fb3f847fa/docs/media/console-overview.webp" width="196" alt="Actual cloud-native-platform operator console; cropped verified browser capture"></a></td>
 <td width="71%" valign="middle">
 <b><a href="https://github.com/Mishkaaass/cloud-native-platform">Cloud-Native Platform</a></b><br>
@@ -101,6 +110,12 @@ Reusable backend service with testing, image scanning and release automation.<br
 [![OpenBao](https://img.shields.io/badge/OpenBao-44546A?style=flat)](https://github.com/Mishkaaass/cloud-native-platform/blob/main/docs/SECRETS.md)
 [![External Secrets Operator (ESO)](https://img.shields.io/badge/External%20Secrets%20Operator%20(ESO)-147D92?style=flat)](https://github.com/Mishkaaass/cloud-native-platform/blob/main/docs/SECRETS.md)
 
+<sub><strong>Backend performance &amp; load testing</strong></sub>
+
+[![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white)](https://github.com/Mishkaaass/high-performance-backend)
+[![k6](https://img.shields.io/badge/k6-7D64FF?style=flat&logo=k6&logoColor=white)](https://github.com/Mishkaaass/high-performance-backend/blob/main/docs/PERFORMANCE.md)
+[![pprof](https://img.shields.io/badge/Profiling-pprof-2756A3?style=flat)](https://github.com/Mishkaaass/high-performance-backend/blob/main/docs/WORKSHOP.md)
+
 <sub>Also: FastAPI · NestJS · React · OpenTelemetry · systemd · SSH · gRPC</sub>
 
 ## Engineering approach
@@ -114,7 +129,7 @@ I focus on reliable delivery, reproducible environments and systems that can be 
 <details>
 <summary>Environment, verification and media notes</summary>
 
-The eight projects are independent local reference implementations using fictional data. Cloud-Native Platform runs real Kubernetes locally; its EKS configuration is a cloud design and mock-tested Terraform contract, not a deployed AWS environment. The redesigned guided console and cross-platform setup are merged on main. The preview is derived from successful real Helm/browser acceptance on ab27ff87; the GitOps and independent local release gates are separate. The linked evidence is revision-specific. v1.0.0 remains the published stable workload release. AutoGo payments are simulated, and the Terraform lab emulates AWS APIs. The monitoring projects use a reviewed shared Grafana source image; see [integration evidence](https://github.com/Mishkaaass/event-driven-platform/actions/runs/50633125205) and repository security policies. Linux/amd64 is the verified reference for that custom image; native arm64 is not certified. CI evidence refers to the linked revision, not a production security certification. Each repository documents setup and platform support.
+The nine projects are independent local reference implementations using fictional data. PerfLab uses real PostgreSQL, Redis and gRPC in its verified Linux/amd64 stack, with an optional Go-only memory mode. Its short fixed-rate latency comparison is not a peak capacity claim; the preview is a montage of original completed browser experiments. Cloud-Native Platform runs real Kubernetes locally; its EKS configuration is a cloud design and mock-tested Terraform contract, not a deployed AWS environment. The redesigned guided console and cross-platform setup are merged on main. The preview is derived from successful real Helm/browser acceptance on ab27ff87; the GitOps and independent local release gates are separate. The linked evidence is revision-specific. v1.0.0 remains the published stable workload release. AutoGo payments are simulated, and the Terraform lab emulates AWS APIs. The monitoring projects use a reviewed shared Grafana source image; see [integration evidence](https://github.com/Mishkaaass/event-driven-platform/actions/runs/50633125205) and repository security policies. Linux/amd64 is the verified reference for that custom image; native arm64 is not certified. CI evidence refers to the linked revision, not a production security certification. Each repository documents setup and platform support.
 
 Original captures are displayed at a compact size. The Cloud-Native card uses a cropped original browser capture; the gallery includes the real rotation result and capture provenance. GIFs are sequences of real still captures rather than live recordings. Motion graphics illustrate concepts, not live telemetry. The starter template's evidence graphic summarizes the historical run linked in its row and is not a screenshot. See [media provenance](assets/README.md).
 

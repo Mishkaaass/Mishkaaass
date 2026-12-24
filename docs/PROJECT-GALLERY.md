@@ -4,6 +4,20 @@ Original repository screenshots and animated sequences of still captures. Each p
 
 [Back to profile](../README.md)
 
+## High-Performance Backend
+
+[<img src="https://raw.githubusercontent.com/Mishkaaass/high-performance-backend/88572f786b365572a6a6558a67c137b6706127e5/docs/media/workshop-preview.gif" width="100%" alt="Actual completed PerfLab guided performance experiments; cropped original screenshot montage">](https://github.com/Mishkaaass/high-performance-backend)
+
+Real 100,000-product catalog with three equivalent execution paths: full scan, indexed lookup and Redis cache-aside. Compare latency, successful throughput, bounded admission and database work. Inspect one real quote, explore capacity and reproduce a cache outage.
+
+[<img src="https://raw.githubusercontent.com/Mishkaaass/high-performance-backend/88572f786b365572a6a6558a67c137b6706127e5/docs/media/quote-trace-detail.png" width="100%" alt="Four real quote responses, showing the source of each response">](https://github.com/Mishkaaass/high-performance-backend/blob/main/docs/WORKSHOP.md)
+
+**Measured local reference:** 5,400 / 5,400 correct responses at 100 offered requests/s; median per-round p95 of 30.481 ms baseline versus 1.121 ms cached, 94.22% fewer store reads vs indexed. This is workload-specific, not a throughput multiplier.
+
+**Capture provenance:** Original CI Chromium images from [run 51551373183](https://github.com/Mishkaaass/high-performance-backend/actions/runs/51551373183), cropped and assembled without changing measured values. The GIF is a sequence of still captures, not a live recording. [Raw capture provenance](https://github.com/Mishkaaass/high-performance-backend/blob/88572f786b365572a6a6558a67c137b6706127e5/evidence/hosted-51551373183/README.md) · [Mobile capture](https://raw.githubusercontent.com/Mishkaaass/high-performance-backend/88572f786b365572a6a6558a67c137b6706127e5/docs/media/captures/mobile.png).
+
+[Source &amp; setup](https://github.com/Mishkaaass/high-performance-backend) · [Verified main](https://github.com/Mishkaaass/high-performance-backend/actions/runs/51579937692) · [Workshop](https://github.com/Mishkaaass/high-performance-backend/blob/main/docs/WORKSHOP.md) · [Releases](https://github.com/Mishkaaass/high-performance-backend/releases)
+
 ## Cloud-Native Platform
 
 [<img src="https://raw.githubusercontent.com/Mishkaaass/cloud-native-platform/358e67c2fca96693c2ac9a6b41bff71fb3f847fa/docs/media/console-overview.webp" width="100%" alt="Actual cloud-native-platform guided overview with real cluster observations and read-only operator terminal">](https://github.com/Mishkaaass/cloud-native-platform)
