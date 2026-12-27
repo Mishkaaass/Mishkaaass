@@ -1,6 +1,6 @@
 # Engineering guide — Moshe Bogo
 
-A practical walkthrough of the nine independent engineering projects. Use this to prepare for technical interviews or to reproduce the engineering exercises. Each linked repository is authoritative for its actual startup commands, constraints and verification.
+A practical walkthrough of the ten independent engineering projects. Use this to prepare for technical interviews or to reproduce the engineering exercises. Each linked repository is authoritative for its actual startup commands, constraints and verification.
 
 ## Read this first
 
@@ -388,6 +388,46 @@ Verified Linux/amd64 local teaching lab; no production customer data, network ex
 
 ---
 
+## FlowOps · Automation & AI Orchestration Platform
+
+[Source and README](https://github.com/Mishkaaass/automation-mcp-platform) · [Stable v1.0.0](https://github.com/Mishkaaass/automation-mcp-platform/releases/tag/v1.0.0) · [All three main CI gates](https://github.com/Mishkaaass/automation-mcp-platform/actions/runs/52107530829) · [Workshop](https://github.com/Mishkaaass/automation-mcp-platform/blob/7658f956bbd7b70665070f971e7d19608a865655/docs/WORKSHOP.md) · [Hebrew learning guide](https://github.com/Mishkaaass/automation-mcp-platform/blob/7658f956bbd7b70665070f971e7d19608a865655/docs/LEARN-HE.md)
+
+### FlowOps: problem and value
+
+An operational workflow may receive repeated events, untrusted input or a request to execute an action before a person has approved it. A successful automation run is not enough: its input, authorization, durable state and final outcome must be independently verifiable.
+
+FlowOps separates collection, workflow routing, policy enforcement, persistence and restricted tool access. This makes duplicate delivery, explicit approval and retry observable instead of relying on a browser click or success notification.
+
+### FlowOps: end-to-end flow
+
+```text
+Chromium / Playwright → authenticated n8n webhook → FastAPI policy API → PostgreSQL state and audit
+MCP stdio client → scoped MCP tools → policy API → independent persisted readback
+Operator dashboard → operator-only approval / rejection / retry → policy API
+```
+
+The browser collects only validated open-ticket fields from a fixed local fixture. n8n uses distinct webhook and API credentials. PostgreSQL transactions record decisions and ordered audit events; an idempotency key makes repeated identical intake safe. MCP discovers three tools to submit and inspect incidents, never to approve an action. The human operator explicitly approves or rejects a synthetic recovery.
+
+### FlowOps: hands-on verification
+
+Run the Linux workshop, inspect the real n8n workflow and PostgreSQL-backed dashboard, collect the three open fictional tickets, and compare the independent MCP readback before and after replay. Use the dashboard to reject a degraded incident or approve and retry a transient failure. Inspect the persisted audit trail and the security reports attached to the release.
+
+### FlowOps: interview questions
+
+**Why separate workflow execution from authorization?** n8n forwards an authenticated request, but the policy API owns role checks and allowed state transitions. A workflow or MCP tool cannot grant itself approval.
+
+**What makes intake idempotent?** A stable identity and matching input return the same persisted incident; conflicting input is rejected. Transactions protect the state and its audit records.
+
+**What does MCP provide?** A standardized tool discovery and invocation interface. This lab uses real SDK stdio tools with restricted submit/read capabilities, not a public HTTP tool server or a model-driven agent.
+
+**What does replay verification prove?** Repeated identical requests preserved the state and audit history for the tested batch. It is not a universal exactly-once delivery guarantee.
+
+### FlowOps: scope and limitations
+
+32 tests and all three hosted jobs passed on the exact published main revision. The release contains checksum-verified runtime SBOMs and full vulnerability reports. The declared scanner gates exclude neither critical nor fixable HIGH findings; other reported findings remain documented. Linux/amd64 is the verified full-stack reference. Synthetic incidents and recovery, no real repairs or external accounts, no LLM, and no production security certification. Native macOS/Windows instructions are not full-stack acceptance.
+
+---
+
 ## A useful study order
 
 1. **Starter template:** run the app, follow source → test → container → verification.
@@ -399,6 +439,7 @@ Verified Linux/amd64 local teaching lab; no production customer data, network ex
 7. **FleetOps:** explain identity, scoped operations, state persistence and rollback across machines.
 8. **Cloud-Native Platform:** explain readiness, Services, HPA, policies, progressive release and GitOps ownership.
 9. **High-Performance Backend:** measure query plans, cache behavior, tail latency, admission and failure recovery.
+10. **FlowOps:** trace browser intake, authenticated orchestration, policy, durable state, restricted MCP tools and explicit approval.
 
 For every lab, be able to explain the problem, draw the flow from memory, identify the failure boundary, reproduce one failure, and state what the evidence proves and does not prove.
 

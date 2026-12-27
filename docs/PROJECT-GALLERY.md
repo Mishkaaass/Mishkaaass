@@ -4,6 +4,22 @@ Original repository screenshots and animated sequences of still captures. Each p
 
 [Back to profile](../README.md)
 
+## FlowOps
+
+[<img src="https://raw.githubusercontent.com/Mishkaaass/automation-mcp-platform/7658f956bbd7b70665070f971e7d19608a865655/evidence/browser/browser-walkthrough.gif" width="100%" alt="Original FlowOps browser walkthrough: fictional open ticket inbox and three ticket details">](https://github.com/Mishkaaass/automation-mcp-platform)
+
+A browser-driven operations lab that demonstrates why automation needs trustworthy inputs, authenticated workflow intake, durable state, scoped tools and explicit human approval. The browser reads a fixed fictional service desk; n8n forwards validated incidents to the FastAPI policy API; PostgreSQL stores state and ordered audit history; MCP independently reads back the persisted results.
+
+[<img src="https://raw.githubusercontent.com/Mishkaaass/automation-mcp-platform/7658f956bbd7b70665070f971e7d19608a865655/evidence/browser/SD-103.png" width="100%" alt="Original synthetic transient-failure ticket from the FlowOps browser exercise">](https://github.com/Mishkaaass/automation-mcp-platform/blob/7658f956bbd7b70665070f971e7d19608a865655/docs/WORKSHOP.md)
+
+**Verified main acceptance:** 32/32 tests and all three hosted CI jobs passed. The browser collected exactly three open tickets and excluded a closed ticket. One healthy incident completed; two awaited approval. Each retained three audit events after exact replay. A separate real Chromium exercise verified operator login, approval, transient failure, retry and mobile layout.
+
+**Capture provenance:** Four actual local Chromium still captures from the 27 December 2026 Linux acceptance, assembled into a cropped/resized slideshow. These are synthetic ticket screens, not fabricated application renders or a continuous recording. The later hosted acceptance is separate evidence. [Evidence ledger](https://github.com/Mishkaaass/automation-mcp-platform/blob/7658f956bbd7b70665070f971e7d19608a865655/evidence/README.md).
+
+**Scope:** Linux/amd64 full-stack teaching lab; no model-driven agents, production remediation, real customer records or external account access. Zero CRITICAL and fixable HIGH findings in the reviewed runtime images; remaining findings are disclosed in the [security guide](https://github.com/Mishkaaass/automation-mcp-platform/blob/7658f956bbd7b70665070f971e7d19608a865655/docs/SECURITY.md).
+
+[Source &amp; setup](https://github.com/Mishkaaass/automation-mcp-platform) · [Verified main](https://github.com/Mishkaaass/automation-mcp-platform/actions/runs/52107530829) · [Workshop](https://github.com/Mishkaaass/automation-mcp-platform/blob/7658f956bbd7b70665070f971e7d19608a865655/docs/WORKSHOP.md) · [v1.0.0 and SBOM/report archive](https://github.com/Mishkaaass/automation-mcp-platform/releases/tag/v1.0.0)
+
 ## High-Performance Backend
 
 [<img src="https://raw.githubusercontent.com/Mishkaaass/high-performance-backend/88572f786b365572a6a6558a67c137b6706127e5/docs/media/workshop-preview.gif" width="100%" alt="Actual completed PerfLab guided performance experiments; cropped original screenshot montage">](https://github.com/Mishkaaass/high-performance-backend)
